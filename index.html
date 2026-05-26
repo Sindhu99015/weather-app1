@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mobile Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Enter city name">
+        <button onclick="searchWeather()">Search</button>
+    </div>
+
+    <!-- Weather Top -->
+    <div class="top">
+        <h2 id="city">Loading...</h2>
+        <h1 id="temp">--°C</h1>
+        <p id="condition">Loading...</p>
+    </div>
+
+    <!-- Weather Details -->
+    <div class="details">
+
+        <div class="card">
+            <h3>Humidity</h3>
+            <p id="humidity">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Wind</h3>
+            <p id="wind">0 km/h</p>
+        </div>
+
+        <div class="card">
+            <h3>Air Quality</h3>
+            <p id="aqi">Good</p>
+        </div>
+
+        <div class="card">
+            <h3>Precipitation</h3>
+            <p id="rain">0%</p>
+        </div>
+
+    </div>
+
+    <!-- Hourly Forecast -->
+    <h2>Hourly Forecast</h2>
+
+    <div class="hourly" id="hourly"></div>
+
+    <!-- Weekly Forecast -->
+    <h2>7 Day Forecast</h2>
+
+    <div class="weekly" id="weekly"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
